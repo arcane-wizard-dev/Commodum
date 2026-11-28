@@ -76,6 +76,9 @@ function Options:Initialize()
 		}
 	})
 
+	-- Debug History
+	AWL.Settings:AddDebugHistoryButton(layout, addonName)
+
 	layout:AddInitializer(CreateSettingsListSectionHeaderInitializer(L["options.quality-of-life"]))
 
 	local _, isInterfaceExpanded = AWL.Settings:AddExpandableHeader(layout, L["options.quality-of-life.section.interface"])
