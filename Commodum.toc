@@ -1,4 +1,5 @@
-## Interface: 120107, 120105, 16001
+## Interface: 120107, 16001
+## ExcludeLoadGameType: wowhack
 ## Title: Commodum
 ## Author: Arcane Wizard | created by diomsg
 
