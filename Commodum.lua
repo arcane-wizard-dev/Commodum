@@ -27,7 +27,7 @@ local CommodumFrame = CreateFrame("Frame", "Commodum")
 local function SlashCommand(msg)
 	if not isInitialized then return end
 
-	local command = strtrim(msg or "")
+	local command = strtrim(msg or ""):lower()
 
 	if command == "" then
 		Utils:OpenSettings()
