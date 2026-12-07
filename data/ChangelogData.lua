@@ -12,6 +12,13 @@ COM.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Changed: Chat commands now ignore capitalization"
+		}
+	},
+	{
+		version = "v1.47",
+		date = "2026-12-02",
+		entries = {
 			"Changed: The addon no longer loads in Talebound",
 			"Removed: TOC version for patch 12.1.5 [retail]"
 		}
@@ -79,15 +86,6 @@ COM.CHANGELOG = {
 		entries = {
 			"Changed: Debug messages are now converted and formatted only when debug mode is enabled",
 			"Requires Arcane Wizard: Library revision 4 or later"
-		}
-	},
-	{
-		version = "v1.38",
-		date = "2026-11-03",
-		entries = {
-			"Changed: The debug mode option now combines an enable checkbox with a Basic or Advanced level selector",
-			"Updated: deDE, enUS, ruRU localizations",
-			"Minor code adjustments"
 		}
 	}
 	-- END GENERATED CHANGELOG
