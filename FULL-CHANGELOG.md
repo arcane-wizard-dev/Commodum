@@ -1,3 +1,6 @@
+**v1.48 (2026-12-07)**
+- Changed: Chat commands now ignore capitalization
+
 **v1.47 (2026-12-02)**
 - Changed: The addon no longer loads in Talebound
 - Removed: TOC version for patch 12.1.5 [retail]
