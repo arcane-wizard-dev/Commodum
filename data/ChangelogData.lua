@@ -12,6 +12,14 @@ COM.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: More questions and answers in the in-game help window",
+			"Updated: deDE, enUS, ruRU localizations"
+		}
+	},
+	{
+		version = "v1.48",
+		date = "2026-12-07",
+		entries = {
 			"Changed: Chat commands now ignore capitalization"
 		}
 	},
@@ -78,14 +86,6 @@ COM.CHANGELOG = {
 			"Changed: The Basic debug level now shows important messages, while Advanced also includes technical details",
 			"Updated: deDE, enUS, ruRU localizations",
 			"Removed obsolete code for better maintainability"
-		}
-	},
-	{
-		version = "v1.39",
-		date = "2026-11-05",
-		entries = {
-			"Changed: Debug messages are now converted and formatted only when debug mode is enabled",
-			"Requires Arcane Wizard: Library revision 4 or later"
 		}
 	}
 	-- END GENERATED CHANGELOG
