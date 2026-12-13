@@ -1,3 +1,7 @@
+**v1.49 (2026-12-13)**
+- Added: More questions and answers in the in-game help window
+- Updated: deDE, enUS, ruRU localizations
+
 **v1.48 (2026-12-07)**
 - Changed: Chat commands now ignore capitalization
 
