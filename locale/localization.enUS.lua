@@ -20,6 +20,10 @@ L["help.faq.poor-items.question"] = "Does each gray item need to be marked for s
 L["help.faq.poor-items.answer"] = "No. With \"Sell Poor-Quality Items\" enabled, Commodum sells all gray items with a vendor price from the bags when a merchant window opens. Selling marked items is a separate option."
 L["help.faq.repair.question"] = "Who pays for automatic repairs?"
 L["help.faq.repair.answer"] = "Commodum uses the current character's gold when visiting a merchant who can repair equipment. If the character cannot afford the repair, a message appears in chat."
+L["help.faq.mark-items.question"] = "How can an item be marked for automatic sale?"
+L["help.faq.mark-items.answer"] = "With \"Sell Marked Items\" enabled, the default shortcut is Alt + right-click on an item in a bag. Using the same shortcut again removes the mark."
+L["help.faq.marked-copies.question"] = "Does a mark apply to just one copy of an item?"
+L["help.faq.marked-copies.answer"] = "The mark applies to every copy of that item, including copies obtained later. Commodum saves marks separately for each character."
 
 -- Options
 

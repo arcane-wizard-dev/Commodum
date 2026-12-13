@@ -12,6 +12,10 @@ L["help.faq.poor-items.question"] = "Müssen graue Gegenstände einzeln markiert
 L["help.faq.poor-items.answer"] = "Nein. Mit „Graue Gegenstände verkaufen“ verkauft Commodum beim Öffnen eines Händlerfensters alle verkäuflichen grauen Gegenstände aus den Taschen. Der Verkauf markierter Gegenstände lässt sich unabhängig davon ein- oder ausschalten."
 L["help.faq.repair.question"] = "Wer bezahlt die automatische Reparatur?"
 L["help.faq.repair.answer"] = "Commodum verwendet das Gold des aktuellen Charakters. Die Ausrüstung wird beim Öffnen eines Händlerfensters mit Reparaturfunktion repariert. Reicht das Gold nicht aus, erscheint eine Meldung im Chat."
+L["help.faq.mark-items.question"] = "Wie lassen sich Gegenstände für den automatischen Verkauf markieren?"
+L["help.faq.mark-items.answer"] = "Bei aktivierter Option „Markierte Gegenstände verkaufen“ genügt standardmäßig ein Rechtsklick bei gedrückter Alt-Taste auf einen Gegenstand in der Tasche. Dieselbe Tastenkombination entfernt die Markierung wieder."
+L["help.faq.marked-copies.question"] = "Gilt eine Markierung nur für einen einzelnen Gegenstand?"
+L["help.faq.marked-copies.answer"] = "Die Markierung gilt für alle Exemplare desselben Gegenstands, auch für später erhaltene. Commodum speichert die Markierungen für jeden Charakter getrennt."
 
 -- Options
 

@@ -42,8 +42,10 @@ end
 
 function Utils.OpenHelp()
 	AWL.Frames:OpenSlashHelp(addonName, {SLASH_Commodum1, SLASH_Commodum2}, nil, {
-		{question = L["help.faq.poor-items.question"], answer = L["help.faq.poor-items.answer"]},
-		{question = L["help.faq.repair.question"], answer = L["help.faq.repair.answer"]}
+		{id = "COM-001", question = L["help.faq.poor-items.question"], answer = L["help.faq.poor-items.answer"]},
+		{id = "COM-002", question = L["help.faq.repair.question"], answer = L["help.faq.repair.answer"]},
+		{id = "COM-003", question = L["help.faq.mark-items.question"], answer = L["help.faq.mark-items.answer"]},
+		{id = "COM-004", question = L["help.faq.marked-copies.question"], answer = L["help.faq.marked-copies.answer"]}
 	})
 end
 
