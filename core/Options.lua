@@ -13,6 +13,7 @@ local L = COM.Localization
 local Options = COM.Modules.Options
 
 -- Module imports
+local HDRRanges = COM.HDR_RANGES
 local QualityOfLife = COM.Modules.QualityOfLife
 local Utils = COM.Modules.Utils
 
@@ -37,6 +38,24 @@ local minimapButtonProxy = setmetatable({}, {
 		end
 	end,
 })
+
+-----------------------
+--- Local Functions ---
+-----------------------
+
+local function ShowHDRError(name)
+	Utils:PrintMessage(L["options.hdr.failed"]:format(name))
+end
+
+local function FormatHDRBrightness(value)
+	return L["options.hdr.nits"]:format(value)
+end
+
+local function FormatHDRFactor(value)
+	local text = string.format("%.6f", value):gsub("0+$", ""):gsub("%.$", "")
+
+	return (text:gsub("%.", L["options.hdr.decimal-separator"]))
+end
 
 ------------------------
 --- Module Functions ---
@@ -190,6 +209,94 @@ function Options:Initialize()
 		},
 		shownPredicate			= isMerchantExpanded
 	})
+
+	-- HDR
+	if AWL.GAME_TYPE_FOREVER and C_CVar and C_CVar.GetCVar("HDROutput") then
+		local hdrHeader = Settings.CreateElementInitializer("Commodum_HDRHeader", {name = L["options.hdr"]})
+		hooksecurefunc(hdrHeader, "InitFrame", function(_, frame)
+			AWL.Controls:AttachInfoTooltip(frame.InfoButton, function() return L["options.hdr.help"] end)
+		end)
+		layout:AddInitializer(hdrHeader)
+
+		-- HDR Output
+		local outputInit, output = AWL.Settings:AddCVarCheckbox(category, {
+			settingKey		= addonName .. "_hdr-output",
+			cvar			= "HDROutput",
+			name			= L["options.hdr.output.name"],
+			tooltip			= L["options.hdr.output.tooltip"],
+			onError			= ShowHDRError
+		})
+
+		local function IsHDROutputEnabled()
+			return output and output:GetValue()
+		end
+
+		-- Manual Brightness
+		AWL.Settings:AddCVarCheckboxSliderCombo(category, {
+			checkbox		= {
+				settingKey	= addonName .. "_hdr-manual-brightness",
+				cvar		= "useHDRBrightness",
+				name		= L["options.hdr.manual-brightness.name"],
+				tooltip		= L["options.hdr.manual-brightness.tooltip"],
+				onError		= ShowHDRError
+			},
+			slider			= {
+				settingKey	= addonName .. "_hdr-brightness",
+				cvar		= "HDRBrightness",
+				name		= L["options.hdr.brightness.name"],
+				tooltip		= L["options.hdr.brightness.tooltip"],
+				minValue	= HDRRanges.brightness.minimum,
+				maxValue	= HDRRanges.brightness.maximum,
+				step		= HDRRanges.brightness.step,
+				formatter	= FormatHDRBrightness,
+				onError		= ShowHDRError
+			},
+			parentInit		= outputInit,
+			parentCondition	= IsHDROutputEnabled
+		})
+
+		-- Manual Peak Brightness
+		AWL.Settings:AddCVarCheckboxSliderCombo(category, {
+			checkbox		= {
+				settingKey	= addonName .. "_hdr-manual-peak",
+				cvar		= "useHDRPeakBrightness",
+				name		= L["options.hdr.manual-peak.name"],
+				tooltip		= L["options.hdr.manual-peak.tooltip"],
+				onError		= ShowHDRError
+			},
+			slider			= {
+				settingKey	= addonName .. "_hdr-peak",
+				cvar		= "HDRPeakBrightness",
+				name		= L["options.hdr.peak.name"],
+				tooltip		= L["options.hdr.peak.tooltip"],
+				minValue	= HDRRanges.peakBrightness.minimum,
+				maxValue	= HDRRanges.peakBrightness.maximum,
+				fixedRange	= true,
+				step		= HDRRanges.peakBrightness.step,
+				formatter	= FormatHDRBrightness,
+				onError		= ShowHDRError
+			},
+			parentInit		= outputInit,
+			parentCondition	= IsHDROutputEnabled
+		})
+
+		-- HDR Factor
+		AWL.Settings:AddCVarSlider(category, {
+			settingKey		= addonName .. "_hdr-factor",
+			cvar			= "HDRFactor",
+			name			= L["options.hdr.factor.name"],
+			tooltip			= L["options.hdr.factor.tooltip"],
+			minValue		= HDRRanges.factor.minimum,
+			maxValue		= HDRRanges.factor.maximum,
+			fixedRange		= true,
+			step			= HDRRanges.factor.step,
+			formatter		= FormatHDRFactor,
+			valueFormat		= "%.1f",
+			onError			= ShowHDRError,
+			parentInit		= outputInit,
+			parentCondition	= IsHDROutputEnabled
+		})
+	end
 
 	-- Profiles Section
 	AWL.Settings:AddProfilesSection(layout, {

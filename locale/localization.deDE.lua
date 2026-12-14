@@ -52,6 +52,24 @@ L["options.auto-sell.marking-modifier.tooltip"] = "Legt fest, welche Modifikator
 L["options.auto-sell.poor.name"] = "Graue Gegenstände verkaufen"
 L["options.auto-sell.poor.tooltip"] = "Verkauft alle Gegenstände der Qualitätsstufe Schlecht (grau) automatisch, sobald ein Händlerfenster geöffnet wird. Diese Einstellung funktioniert unabhängig vom Verkauf manuell markierter Gegenstände."
 
+L["options.hdr"] = "HDR"
+L["options.hdr.help"] = "Commodum liest und ändert die HDR-Einstellungen direkt in WoW. Die Werte sind unabhängig vom aktiven Commodum-Profil. Ein Profilwechsel oder das Zurücksetzen der Addoneinstellungen lässt sie unverändert."
+L["options.hdr.output.name"] = "HDR-Ausgabe"
+L["options.hdr.output.tooltip"] = "Aktiviert die HDR-Ausgabe, sofern der Monitor und die Grafikeinstellungen sie unterstützen."
+L["options.hdr.manual-brightness.name"] = "Helligkeit manuell festlegen"
+L["options.hdr.manual-brightness.tooltip"] = "Verwendet den eingestellten Wert anstelle der automatisch erkannten Helligkeit."
+L["options.hdr.brightness.name"] = "Helligkeit"
+L["options.hdr.brightness.tooltip"] = "Legt die Helligkeit für Referenzweiß in Nits fest."
+L["options.hdr.manual-peak.name"] = "Spitzenhelligkeit manuell festlegen"
+L["options.hdr.manual-peak.tooltip"] = "Verwendet den eingestellten Wert anstelle der automatisch erkannten Spitzenhelligkeit."
+L["options.hdr.peak.name"] = "Spitzenhelligkeit"
+L["options.hdr.peak.tooltip"] = "Legt die maximale Helligkeit des Monitors in Nits fest."
+L["options.hdr.factor.name"] = "HDR-Faktor"
+L["options.hdr.factor.tooltip"] = "Legt fest, wie viel heller Lichteffekte im Vergleich zu SDR sein dürfen. Die Spitzenhelligkeit des Monitors begrenzt den Effekt."
+L["options.hdr.nits"] = "%d Nits"
+L["options.hdr.decimal-separator"] = ","
+L["options.hdr.failed"] = "WoW konnte die Einstellung „%s“ nicht ändern."
+
 -- General
 
 L["minimap-button.tooltip"] = "|cnLINK_FONT_COLOR:Rechtsklick|r zum Öffnen der Einstellungen."

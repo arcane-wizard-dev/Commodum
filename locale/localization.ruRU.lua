@@ -52,6 +52,24 @@ L["options.auto-sell.marking-modifier.tooltip"] = "Определяет клав
 L["options.auto-sell.poor.name"] = "Продавать предметы низкого качества"
 L["options.auto-sell.poor.tooltip"] = "Автоматически продаёт все предметы низкого качества (серые) при открытии окна торговца. Этот параметр работает независимо от продажи предметов, отмеченных вручную."
 
+L["options.hdr"] = "HDR"
+L["options.hdr.help"] = "Commodum считывает и изменяет настройки HDR непосредственно в WoW. Значения не зависят от активного профиля Commodum и сохраняются при смене профиля или сбросе настроек аддона."
+L["options.hdr.output.name"] = "Вывод в HDR"
+L["options.hdr.output.tooltip"] = "Включает вывод в HDR, если его поддерживают монитор и настройки графики."
+L["options.hdr.manual-brightness.name"] = "Задать яркость вручную"
+L["options.hdr.manual-brightness.tooltip"] = "Использует заданную яркость вместо автоматически определённой."
+L["options.hdr.brightness.name"] = "Яркость"
+L["options.hdr.brightness.tooltip"] = "Задаёт яркость эталонного белого цвета в нитах."
+L["options.hdr.manual-peak.name"] = "Задать пиковую яркость вручную"
+L["options.hdr.manual-peak.tooltip"] = "Использует заданную пиковую яркость вместо автоматически определённой."
+L["options.hdr.peak.name"] = "Пиковая яркость"
+L["options.hdr.peak.tooltip"] = "Задаёт максимальную яркость монитора в нитах."
+L["options.hdr.factor.name"] = "Коэффициент HDR"
+L["options.hdr.factor.tooltip"] = "Определяет, насколько ярче может быть освещение по сравнению с SDR. Эффект ограничен пиковой яркостью монитора."
+L["options.hdr.nits"] = "%d нит"
+L["options.hdr.decimal-separator"] = ","
+L["options.hdr.failed"] = "Не удалось изменить настройку «%s» в WoW."
+
 -- General
 
 L["minimap-button.tooltip"] = "|cnLINK_FONT_COLOR:Щёлкните правой кнопкой мыши|r, чтобы открыть настройки."

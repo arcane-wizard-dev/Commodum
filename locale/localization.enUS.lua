@@ -60,6 +60,24 @@ L["options.auto-sell.marking-modifier.tooltip"] = "Sets the modifier key that ma
 L["options.auto-sell.poor.name"] = "Sell Poor-Quality Items"
 L["options.auto-sell.poor.tooltip"] = "Automatically sells every poor-quality (gray) item when a merchant window opens. This setting works independently from selling manually marked items."
 
+L["options.hdr"] = "HDR"
+L["options.hdr.help"] = "Commodum reads and changes HDR settings directly in WoW. These values are independent of the active Commodum profile. Switching profiles or resetting addon options leaves them unchanged."
+L["options.hdr.output.name"] = "HDR Output"
+L["options.hdr.output.tooltip"] = "Enables HDR output if the monitor and graphics settings support it."
+L["options.hdr.manual-brightness.name"] = "Set Brightness Manually"
+L["options.hdr.manual-brightness.tooltip"] = "Uses the selected brightness instead of the automatically detected value."
+L["options.hdr.brightness.name"] = "Brightness"
+L["options.hdr.brightness.tooltip"] = "Sets the brightness of reference white in nits."
+L["options.hdr.manual-peak.name"] = "Set Peak Brightness Manually"
+L["options.hdr.manual-peak.tooltip"] = "Uses the selected peak brightness instead of the automatically detected value."
+L["options.hdr.peak.name"] = "Peak Brightness"
+L["options.hdr.peak.tooltip"] = "Sets the monitor's maximum brightness in nits."
+L["options.hdr.factor.name"] = "HDR Factor"
+L["options.hdr.factor.tooltip"] = "Sets how much brighter lighting can be compared to SDR. The monitor's peak brightness limits the effect."
+L["options.hdr.nits"] = "%d nits"
+L["options.hdr.decimal-separator"] = "."
+L["options.hdr.failed"] = "WoW could not change the setting \"%s\"."
+
 -- General
 
 L["minimap-button.tooltip"] = "|cnLINK_FONT_COLOR:Right-click|r to open the options."

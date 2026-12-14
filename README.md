@@ -8,9 +8,11 @@ Commodum is a World of Warcraft addon that makes everyday gameplay more convenie
 
 > ⚠️ **Important!** This addon requires **Arcane Wizard: Library**. See Installation & Quick Start for installation details.
 
-## Key Feature
+## Key Features
 
 **Quality of Life Tweaks** - Enable the quality-of-life tweaks you want to use and configure them individually.
+
+**HDR** - View and adjust WoW's HDR settings independently of your Commodum profile (Forever only).
 
 ## Features
 
@@ -29,6 +31,12 @@ Individual features and display options can be configured in the addon settings.
 * Automatically repairs all damaged items using personal funds when a repair merchant window opens.
 * Automatically sells sellable poor-quality (gray) items from the bags when a merchant window opens; locked items are skipped.
 * At merchants, automatically sells items marked by right-clicking while holding a modifier key, skipping locked and unsellable items.
+
+### HDR (Forever Only)
+
+* Shows WoW's current HDR settings and changes them only when you adjust a control.
+* Lets you turn HDR output on or off and choose automatic or manual settings for brightness and peak brightness.
+* Lets you adjust the HDR factor to control how bright lighting can get compared to SDR.
 
 ## Supported Languages & Flavors
 

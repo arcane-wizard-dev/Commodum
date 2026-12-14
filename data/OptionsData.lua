@@ -8,6 +8,13 @@ COM.LOOT_TOAST_OPTIONS = {
 	{variableName = "hide-loot-toasts-currency", localizationKey = "options.quality-of-life.hide-loot-toasts.currency"}
 }
 
+-- HDR slider ranges
+COM.HDR_RANGES = {
+	brightness = {minimum = 1, maximum = 1000, step = 1},
+	peakBrightness = {minimum = 1, maximum = 2000, step = 1},
+	factor = {minimum = 1, maximum = 2, step = 0.1}
+}
+
 COM.OPTIONS_DEFAULTS = {
 	["general"] = {
 		["minimap-button"] = {
