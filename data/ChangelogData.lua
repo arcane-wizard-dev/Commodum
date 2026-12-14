@@ -12,6 +12,15 @@ COM.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: HDR - Adjust WoW's HDR output, brightness, peak brightness, and HDR factor independently of the active Commodum profile [forever]",
+			"Updated: deDE, enUS, ruRU localizations",
+			"Requires Arcane Wizard: Library revision 10 or later"
+		}
+	},
+	{
+		version = "v1.49",
+		date = "2026-12-13",
+		entries = {
 			"Added: More questions and answers in the in-game help window",
 			"Updated: deDE, enUS, ruRU localizations"
 		}
@@ -77,15 +86,6 @@ COM.CHANGELOG = {
 		date = "2026-11-08",
 		entries = {
 			"Refactoring of the addon structure and source code"
-		}
-	},
-	{
-		version = "v1.40",
-		date = "2026-11-06",
-		entries = {
-			"Changed: The Basic debug level now shows important messages, while Advanced also includes technical details",
-			"Updated: deDE, enUS, ruRU localizations",
-			"Removed obsolete code for better maintainability"
 		}
 	}
 	-- END GENERATED CHANGELOG
