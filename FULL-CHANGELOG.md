@@ -1,3 +1,8 @@
+**v1.50 (2026-12-14)**
+- Added: HDR - Adjust WoW's HDR output, brightness, peak brightness, and HDR factor independently of the active Commodum profile [forever]
+- Updated: deDE, enUS, ruRU localizations
+- Requires Arcane Wizard: Library revision 10 or later
+
 **v1.49 (2026-12-13)**
 - Added: More questions and answers in the in-game help window
 - Updated: deDE, enUS, ruRU localizations
