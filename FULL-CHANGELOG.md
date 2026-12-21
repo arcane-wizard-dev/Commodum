@@ -1,3 +1,6 @@
+**v1.51 (2026-12-17)**
+- Added: TOC version for patch 12.2.0 [retail]
+
 **v1.50 (2026-12-14)**
 - Added: HDR - Adjust WoW's HDR output, brightness, peak brightness, and HDR factor independently of the active Commodum profile [forever]
 - Updated: deDE, enUS, ruRU localizations

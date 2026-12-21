@@ -12,6 +12,13 @@ COM.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: TOC version for patch 12.2.0 [retail]"
+		}
+	},
+	{
+		version = "v1.50",
+		date = "2026-12-14",
+		entries = {
 			"Added: HDR - Adjust WoW's HDR output, brightness, peak brightness, and HDR factor independently of the active Commodum profile [forever]",
 			"Updated: deDE, enUS, ruRU localizations",
 			"Requires Arcane Wizard: Library revision 10 or later"
@@ -79,13 +86,6 @@ COM.CHANGELOG = {
 			"Changed: Reworked the options menu to prevent errors in Blizzard's settings and added a button to restore default values",
 			"Removed: Addon options from Blizzard's settings search",
 			"Requires Arcane Wizard: Library revision 5 or later"
-		}
-	},
-	{
-		version = "v1.41",
-		date = "2026-11-08",
-		entries = {
-			"Refactoring of the addon structure and source code"
 		}
 	}
 	-- END GENERATED CHANGELOG
