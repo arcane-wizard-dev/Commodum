@@ -52,6 +52,9 @@ To manage the addon, type the following commands in chat and press Enter:
 * Type `/com` or `/commodum` to access the addon options menu.
 * Type `/com help` or `/commodum help` to see the available chat commands and answers to frequently asked questions.
 * Type `/com changelog` or `/commodum changelog` to open the changelog.
+* Type `/com log` or `/commodum log` to open the debug history.
+* Type `/com version` or `/commodum version` to see the addon, library, and game versions in chat.
+* Type `/com profile` or `/commodum profile` to see whether the current character uses the account profile or a character profile.
 
 ## Bugs & Feedback
 
