@@ -12,6 +12,14 @@ COM.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: Chat commands to open the debug history (log), show version information (version), and check the active profile (profile)",
+			"Requires Arcane Wizard: Library revision 11 or later"
+		}
+	},
+	{
+		version = "v1.52",
+		date = "2026-12-23",
+		entries = {
 			"Added: TOC version for patch 1.60.2 [forever]"
 		}
 	},
@@ -76,14 +84,6 @@ COM.CHANGELOG = {
 		entries = {
 			"Added: A help command lists available slash commands, and unknown commands show a hint in chat",
 			"Requires Arcane Wizard: Library revision 6 or later"
-		}
-	},
-	{
-		version = "v1.43",
-		date = "2026-11-14",
-		entries = {
-			"Changed: 24-Hour Clock and Auto-Watch Reputation are now disabled by default",
-			"Minor code adjustments"
 		}
 	}
 	-- END GENERATED CHANGELOG
